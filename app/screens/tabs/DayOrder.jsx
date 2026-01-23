@@ -2,7 +2,6 @@ import React, { useEffect, useState } from 'react';
 import { View, Text, ScrollView, StyleSheet } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-//hier worden gekozen producten opgeslagen die de gebruiker eerder heeft geselecteerd
 export default function DayOrder() {
   const [chosenProducts, setChosenProducts] = useState([]);
 
