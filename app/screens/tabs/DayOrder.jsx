@@ -5,7 +5,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 export default function DayOrder() {
   const [chosenProducts, setChosenProducts] = useState([]);
 
-  //
+  
   useEffect(() => {
     const loadChosenProducts = async () => {
       const stored = await AsyncStorage.getItem('chosenProducts');
@@ -63,8 +63,8 @@ const styles = StyleSheet.create({
     padding: 15,
     marginVertical: 8,
     borderRadius: 10,
-    elevation: 3, // voor schaduw op Android
-    shadowColor: '#000', // voor schaduw op iOS
+    elevation: 3,
+    shadowColor: '#000', 
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.2,
     shadowRadius: 3,
