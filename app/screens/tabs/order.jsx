@@ -74,7 +74,7 @@ export default function Order() {
       <View style={styles.container}>
         <Text style={styles.label}>Veel gekozen producten:</Text>
         <Text style={styles.label}>
-          Bestellingen voor 11.30 worden geweigerd.
+          Bestellingen na 11.30 worden geweigerd.
         </Text>
 
         <Picker
